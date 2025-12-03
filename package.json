@@ -1,0 +1,30 @@
+{
+  "name": "arkit-lite",
+  "version": "1.0.0",
+  "description": "A lightweight Arweave storage SDK with built-in encryption support",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "node dist/examples/basic.js"
+  },
+  "keywords": [
+    "arweave",
+    "storage",
+    "encryption",
+    "blockchain",
+    "decentralized"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "aes-js": "^3.1.2",
+    "arweave": "^1.14.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
+
